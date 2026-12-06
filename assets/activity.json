@@ -2,18 +2,6 @@
   "login": "krishna3251",
   "repositories": [
     {
-      "name": "krishna3251",
-      "nameWithOwner": "krishna3251/krishna3251",
-      "url": "https://github.com/krishna3251/krishna3251",
-      "isFork": false,
-      "isArchived": false,
-      "stargazerCount": 0,
-      "primaryLanguage": {
-        "name": "Python"
-      },
-      "pushedAt": "2026-12-06T01:01:29Z"
-    },
-    {
       "name": "porfolio-test-33",
       "nameWithOwner": "krishna3251/porfolio-test-33",
       "url": "https://github.com/krishna3251/porfolio-test-33",
@@ -23,7 +11,19 @@
       "primaryLanguage": {
         "name": "CSS"
       },
-      "pushedAt": "2026-11-29T17:24:11Z"
+      "pushedAt": "2026-12-06T17:06:22Z"
+    },
+    {
+      "name": "krishna3251",
+      "nameWithOwner": "krishna3251/krishna3251",
+      "url": "https://github.com/krishna3251/krishna3251",
+      "isFork": false,
+      "isArchived": false,
+      "stargazerCount": 0,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "pushedAt": "2026-12-06T08:53:47Z"
     },
     {
       "name": "lexus_dc",
@@ -225,7 +225,7 @@
     }
   ],
   "calendar": {
-    "totalContributions": 1071,
+    "totalContributions": 1072,
     "weeks": [
       {
         "contributionDays": [
@@ -2259,12 +2259,12 @@
         "contributionDays": [
           {
             "date": "2026-12-06",
-            "contributionCount": 0,
+            "contributionCount": 1,
             "weekday": 0
           }
         ]
       }
     ]
   },
-  "updated_at": "2026-12-06 08:53 UTC"
+  "updated_at": "2026-12-06 17:54 UTC"
 }
