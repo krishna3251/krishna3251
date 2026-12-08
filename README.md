@@ -25,10 +25,10 @@ I’m **Krishna**, a BCA graduate from India building AI-powered systems, Discor
 
 The bounty is **fictional**. The public GitHub figures below come from this account’s latest successful refresh. Repository language counts describe primary languages of owned non-fork repositories; they are not a measure of proficiency.
 
-<a href="https://github.com/krishna3251?tab=repositories"><img src="assets/activity.svg?v=4a9ec9fb0cd6" alt="Public owned repositories, stars, contributions, repository languages and last successful refresh." width="100%" /></a>
+<a href="https://github.com/krishna3251?tab=repositories"><img src="assets/activity.svg?v=3658f8856cbe" alt="Public owned repositories, stars, contributions, repository languages and last successful refresh." width="100%" /></a>
 
 <!-- ACTIVITY:START -->
-<sub>Last successful refresh: **2026-12-07 22:54 UTC** · hourly + profile updates · public data only</sub>
+<sub>Last successful refresh: **2026-12-08 08:13 UTC** · hourly + profile updates · public data only</sub>
 
 **Public owned repositories:** 19 · **Stars on owned repositories:** 17 · **Contributions in GitHub's calendar period:** 1,076
 
@@ -68,7 +68,7 @@ A Discord bot for building community setups.
 
 ## Grand line of contributions
 
-<a href="https://github.com/krishna3251"><img src="assets/contributions.gif?v=6bae77e35074" alt="Krishna's GitHub contribution calendar as an animated sea chart. Cell colors represent contribution counts; the moving outline is decorative." width="100%" /></a>
+<a href="https://github.com/krishna3251"><img src="assets/contributions.gif?v=409677197f84" alt="Krishna's GitHub contribution calendar as an animated sea chart. Cell colors represent contribution counts; the moving outline is decorative." width="100%" /></a>
 
 The chart uses this account’s GitHub contribution calendar; the moving trail is decorative. The legend shows increasing activity, and the date range and total are printed on the chart. Data is refreshed hourly when the workflow succeeds.
 
