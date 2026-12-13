@@ -2,6 +2,18 @@
   "login": "krishna3251",
   "repositories": [
     {
+      "name": "krishna3251",
+      "nameWithOwner": "krishna3251/krishna3251",
+      "url": "https://github.com/krishna3251/krishna3251",
+      "isFork": false,
+      "isArchived": false,
+      "stargazerCount": 0,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "pushedAt": "2026-12-12T11:10:17Z"
+    },
+    {
       "name": "porfolio-test-33",
       "nameWithOwner": "krishna3251/porfolio-test-33",
       "url": "https://github.com/krishna3251/porfolio-test-33",
@@ -12,18 +24,6 @@
         "name": "CSS"
       },
       "pushedAt": "2026-12-12T04:54:10Z"
-    },
-    {
-      "name": "krishna3251",
-      "nameWithOwner": "krishna3251/krishna3251",
-      "url": "https://github.com/krishna3251/krishna3251",
-      "isFork": false,
-      "isArchived": false,
-      "stargazerCount": 0,
-      "primaryLanguage": {
-        "name": "Python"
-      },
-      "pushedAt": "2026-12-11T20:56:11Z"
     },
     {
       "name": "lexus_dc",
@@ -227,45 +227,6 @@
   "calendar": {
     "totalContributions": 1082,
     "weeks": [
-      {
-        "contributionDays": [
-          {
-            "date": "2025-12-07",
-            "contributionCount": 0,
-            "weekday": 0
-          },
-          {
-            "date": "2025-12-08",
-            "contributionCount": 0,
-            "weekday": 1
-          },
-          {
-            "date": "2025-12-09",
-            "contributionCount": 0,
-            "weekday": 2
-          },
-          {
-            "date": "2025-12-10",
-            "contributionCount": 0,
-            "weekday": 3
-          },
-          {
-            "date": "2025-12-11",
-            "contributionCount": 0,
-            "weekday": 4
-          },
-          {
-            "date": "2025-12-12",
-            "contributionCount": 0,
-            "weekday": 5
-          },
-          {
-            "date": "2025-12-13",
-            "contributionCount": 0,
-            "weekday": 6
-          }
-        ]
-      },
       {
         "contributionDays": [
           {
@@ -2293,8 +2254,17 @@
             "weekday": 6
           }
         ]
+      },
+      {
+        "contributionDays": [
+          {
+            "date": "2026-12-13",
+            "contributionCount": 0,
+            "weekday": 0
+          }
+        ]
       }
     ]
   },
-  "updated_at": "2026-12-12 11:10 UTC"
+  "updated_at": "2026-12-13 02:57 UTC"
 }
