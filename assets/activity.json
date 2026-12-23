@@ -2,6 +2,18 @@
   "login": "krishna3251",
   "repositories": [
     {
+      "name": "PathForge",
+      "nameWithOwner": "krishna3251/PathForge",
+      "url": "https://github.com/krishna3251/PathForge",
+      "isFork": false,
+      "isArchived": false,
+      "stargazerCount": 0,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "pushedAt": "2026-12-23T17:14:04Z"
+    },
+    {
       "name": "krishna3251",
       "nameWithOwner": "krishna3251/krishna3251",
       "url": "https://github.com/krishna3251/krishna3251",
@@ -11,7 +23,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-23T02:23:46Z"
+      "pushedAt": "2026-12-23T10:05:55Z"
     },
     {
       "name": "porfolio-test-33",
@@ -225,7 +237,7 @@
     }
   ],
   "calendar": {
-    "totalContributions": 1082,
+    "totalContributions": 1096,
     "weeks": [
       {
         "contributionDays": [
@@ -2274,12 +2286,12 @@
           },
           {
             "date": "2026-12-23",
-            "contributionCount": 0,
+            "contributionCount": 14,
             "weekday": 3
           }
         ]
       }
     ]
   },
-  "updated_at": "2026-12-23 10:05 UTC"
+  "updated_at": "2026-12-23 17:20 UTC"
 }
