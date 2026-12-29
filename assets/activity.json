@@ -2,6 +2,18 @@
   "login": "krishna3251",
   "repositories": [
     {
+      "name": "krishna3251",
+      "nameWithOwner": "krishna3251/krishna3251",
+      "url": "https://github.com/krishna3251/krishna3251",
+      "isFork": false,
+      "isArchived": false,
+      "stargazerCount": 0,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "pushedAt": "2026-12-29T11:01:37Z"
+    },
+    {
       "name": "astra-fx",
       "nameWithOwner": "krishna3251/astra-fx",
       "url": "https://github.com/krishna3251/astra-fx",
@@ -12,18 +24,6 @@
         "name": "Python"
       },
       "pushedAt": "2026-12-29T04:57:42Z"
-    },
-    {
-      "name": "krishna3251",
-      "nameWithOwner": "krishna3251/krishna3251",
-      "url": "https://github.com/krishna3251/krishna3251",
-      "isFork": false,
-      "isArchived": false,
-      "stargazerCount": 0,
-      "primaryLanguage": {
-        "name": "Python"
-      },
-      "pushedAt": "2026-12-29T02:25:31Z"
     },
     {
       "name": "server-builder-bot",
@@ -2300,5 +2300,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-29 11:01 UTC"
+  "updated_at": "2026-12-29 18:51 UTC"
 }
